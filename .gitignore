@@ -1,0 +1,10 @@
+# Virtual Environment
+venv/
+
+# Django-specific
+db.sqlite3
+*.pyc
+__pycache__/
+
+# Media files (optional, but good practice for public repos)
+/media/
